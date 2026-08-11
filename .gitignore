@@ -1,0 +1,16 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+/vendor/
+/bin/
+/build/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
